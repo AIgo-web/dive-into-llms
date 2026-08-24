@@ -1,0 +1,87 @@
+{
+  "id": "dive-into-llms",
+  "title": "动手学大模型 图解教程",
+  "description": "由上海交通大学《动手学大模型 Dive into LLMs》开源教程（GitHub 5 万+ Star，公益免费）整理的图解版：把 11 个实践章节拆成「会用、会改、会守、会干活」四阶段——微调部署、提示学习与思维链、知识编辑、数学推理（蒸馏迷你 R1）、多模态大模型、模型水印、越狱攻击、文本隐写术、智能体安全、RLHF 安全对齐、GUI 智能体，另附昇腾《大模型开发全流程》扩展课。\n\n全站 15+ 张手绘 SVG 图解、文字只讲要点、零基础友好。",
+  "icon": "🤖",
+  "coverColor": "from-indigo-500 to-purple-600",
+  "status": "published",
+  "createdAt": "2026-08-24",
+  "updatedAt": "2026-08-24",
+  "postIds": [],
+  "reports": [
+    {
+      "id": "dive-into-llms-course-site",
+      "title": "动手学大模型 图解教程（教学网站）",
+      "description": "11 章 · 15+ 张 SVG 图解 · 图解为主文字为辅，浏览器直接学习",
+      "type": "html",
+      "htmlUrl": "/dive-into-llms/",
+      "size": "在线"
+    }
+  ],
+  "materials": [],
+  "platforms": [],
+  "tools": [],
+  "sections": [
+    {
+      "id": "dive-into-llms-start",
+      "title": "导引 · 学习全景地图",
+      "description": "四阶段路线图：入门会用 → 进阶改造 → 攻防守护 → 应用干活",
+      "icon": "🗺️",
+      "items": [
+        {"id": "dive-into-llms-00", "name": "学习全景导引图", "description": "四阶段学习路线 + 能力拆解 + 扩展课总览", "url": "/dive-into-llms/#s00", "badge": "导引", "badgeColor": "orange"}
+      ]
+    },
+    {
+      "id": "dive-into-llms-basic",
+      "title": "壹 · 入门 · 会用",
+      "description": "调模型、问问题：从微调到部署，从提示到思维链",
+      "icon": "🌱",
+      "items": [
+        {"id": "dive-into-llms-01", "name": "§1 微调与部署", "description": "选模型 → 微调 → Gradio 部署在线 Demo", "url": "/dive-into-llms/#s01", "badge": "入门", "badgeColor": "green"},
+        {"id": "dive-into-llms-02", "name": "§2 提示学习与思维链", "description": "零样本 / 少样本 / CoT / PoT 四种问法", "url": "/dive-into-llms/#s02", "badge": "入门", "badgeColor": "green"}
+      ]
+    },
+    {
+      "id": "dive-into-llms-adv",
+      "title": "贰 · 进阶 · 改造",
+      "description": "动模型内部：知识编辑、数学推理、多模态",
+      "icon": "🔧",
+      "items": [
+        {"id": "dive-into-llms-03", "name": "§3 知识编辑", "description": "EasyEdit + ROME：把梅西从足球改成篮球", "url": "/dive-into-llms/#s03", "badge": "进阶", "badgeColor": "blue"},
+        {"id": "dive-into-llms-04", "name": "§4 数学推理", "description": "用 DeepSeek-R1 当老师，蒸馏一个迷你 R1", "url": "/dive-into-llms/#s04", "badge": "进阶", "badgeColor": "blue"},
+        {"id": "dive-into-llms-08", "name": "§8 多模态大模型", "description": "两种 MLLM 架构 + NExT-GPT 任意到任意模态", "url": "/dive-into-llms/#s08", "badge": "进阶", "badgeColor": "blue"}
+      ]
+    },
+    {
+      "id": "dive-into-llms-sec",
+      "title": "叁 · 攻防 · 守护",
+      "description": "让 AI 安全可靠：水印、越狱、隐写、智能体安全、RLHF 对齐",
+      "icon": "🛡️",
+      "items": [
+        {"id": "dive-into-llms-05", "name": "§5 模型水印", "description": "给 AI 文字盖隐形章，算法一验便知", "url": "/dive-into-llms/#s05", "badge": "安全", "badgeColor": "red"},
+        {"id": "dive-into-llms-06", "name": "§6 越狱攻击", "description": "先学会撬锁，才知道锁哪里不牢", "url": "/dive-into-llms/#s06", "badge": "安全", "badgeColor": "red"},
+        {"id": "dive-into-llms-07", "name": "§7 文本隐写术", "description": "把秘密藏进「正常」的 AI 文字里", "url": "/dive-into-llms/#s07", "badge": "安全", "badgeColor": "red"},
+        {"id": "dive-into-llms-10", "name": "§10 智能体安全", "description": "R-Judge：给智能体行为做安全体检", "url": "/dive-into-llms/#s10", "badge": "安全", "badgeColor": "red"},
+        {"id": "dive-into-llms-11", "name": "§11 RLHF 安全对齐", "description": "PPO 三步循环：给大模型上思想品德课", "url": "/dive-into-llms/#s11", "badge": "安全", "badgeColor": "red"}
+      ]
+    },
+    {
+      "id": "dive-into-llms-app",
+      "title": "肆 · 应用 · 干活",
+      "description": "让 AI 替你操作界面：GUI 智能体",
+      "icon": "🤖",
+      "items": [
+        {"id": "dive-into-llms-09", "name": "§9 GUI 智能体", "description": "看截图 → 点鼠标：AI 学会操作手机/电脑", "url": "/dive-into-llms/#s09", "badge": "应用", "badgeColor": "blue"}
+      ]
+    },
+    {
+      "id": "dive-into-llms-ext",
+      "title": "扩展 · 昇腾开发全流程",
+      "description": "与华为昇腾联合的国产化公益课：初级→中级→高级",
+      "icon": "🌟",
+      "items": [
+        {"id": "dive-into-llms-x1", "name": "扩展 · 昇腾《大模型开发全流程》", "description": "初级快速上手 / 中级迁移调优 / 高级全流程开发", "url": "/dive-into-llms/#sx1", "badge": "扩展", "badgeColor": "orange"}
+      ]
+    }
+  ]
+}
